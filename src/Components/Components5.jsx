@@ -39,6 +39,12 @@ const Container = styled.div`
   justify-content: center;
   background-color: #242323;
   align-items: center;
+
+  @media only screen and (min-width: 320px) and (max-width: 768px) {
+    width: 100%;
+    height: 100%;
+    background-color: #f7f7f7;
+  }
   article {
     width: 90%;
     height: 75%;
@@ -50,9 +56,9 @@ const Container = styled.div`
 
     @media only screen and (min-width: 320px) and (max-width: 768px) {
       width: 100%;
-      height: max-content;
       display: flex;
       flex-direction: column;
+      align-items: center;
     }
     .left {
       width: 50%;
@@ -61,6 +67,16 @@ const Container = styled.div`
       display: flex;
       justify-content: center;
       align-items: center;
+
+      @media only screen and (min-width: 320px) and (max-width: 768px) {
+        width: 100%;
+        display: flex;
+        img {
+          width: 100%;
+          height: 100%;
+        }
+      }
+
       img {
         width: 80%;
         height: 90%;
@@ -73,6 +89,10 @@ const Container = styled.div`
       display: flex;
       justify-content: center;
       align-items: center;
+
+      @media only screen and (min-width: 320px) and (max-width: 768px) {
+        width: 100%;
+      }
       .hero_left {
         width: 100%;
         height: 100%;
@@ -81,6 +101,12 @@ const Container = styled.div`
 
         gap: 1.5rem;
         padding: 2rem;
+        @media only screen and (min-width: 320px) and (max-width: 768px) {
+          width: 100%;
+          display: flex;
+          align-items: center;
+          text-align: center;
+        }
         .smart_btn {
           padding: 0.5rem 0.9rem;
           border-radius: 2rem;

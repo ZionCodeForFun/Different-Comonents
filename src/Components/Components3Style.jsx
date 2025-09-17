@@ -6,6 +6,11 @@ export const Container = styled.div`
   display: flex;
   justify-content: center;
   align-items: center;
+  @media only screen and (min-width: 320px) and (max-width: 768px) {
+    width: 100%;
+    height: 100%;
+    background-color: #f7f7f7;
+  }
   article {
     width: 90%;
     height: 90%;
@@ -14,19 +19,37 @@ export const Container = styled.div`
     border-radius: 2rem;
     background-color: #f7f7f7;
     padding-top: 1rem;
+    @media only screen and (min-width: 320px) and (max-width: 768px) {
+      width: 100%;
+      height: 100%;
+    }
     .review {
       display: flex;
       height: 20vh;
-
       width: 100%;
       justify-content: center;
+      @media only screen and (min-width: 320px) and (max-width: 768px) {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
       .top_left {
         width: 70%;
         height: 100%;
-
         display: flex;
         flex-direction: column;
         gap: 0.3rem;
+        @media only screen and (min-width: 320px) and (max-width: 768px) {
+          width: 100%;
+          height: 100%;
+          margin-left: 3rem;
+
+          p {
+            line-height: 1.5rem;
+          }
+        }
         .blog_btn {
           padding: 0.5rem 0.9rem;
           border-radius: 2rem;
@@ -52,6 +75,11 @@ export const Container = styled.div`
         display: flex;
         justify-content: center;
         align-items: center;
+        @media only screen and (min-width: 320px) and (max-width: 768px) {
+          width: 100%;
+          height: 100%;
+          display: flex;
+        }
         gap: 1rem;
         .arrow1 {
           padding: 1rem;
@@ -78,6 +106,13 @@ export const Container = styled.div`
       height: 60%;
       margin-top: 1rem;
       gap: 1rem;
+      @media only screen and (min-width: 320px) and (max-width: 768px) {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
 
       img {
         width: 100%;
@@ -92,6 +127,10 @@ export const Container = styled.div`
         flex-direction: column;
         border-radius: 2rem;
         padding: 1rem;
+        @media only screen and (min-width: 320px) and (max-width: 768px) {
+          width: 100%;
+          height: 100%;
+        }
         .left_profile_holder {
           display: flex;
           width: 100%;
@@ -145,6 +184,10 @@ export const Container = styled.div`
         flex-direction: column;
         border-radius: 2rem;
         padding: 1rem;
+        @media only screen and (min-width: 320px) and (max-width: 768px) {
+          width: 100%;
+          height: 100%;
+        }
         .right_profile_holder {
           display: flex;
           width: 100%;
@@ -200,6 +243,7 @@ export const Container = styled.div`
       display: flex;
       justify-content: center;
       margin-top: 1rem;
+
       button {
         padding: 0.7rem 1rem;
         border-radius: 2rem;

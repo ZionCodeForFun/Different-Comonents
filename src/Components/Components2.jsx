@@ -89,6 +89,11 @@ const Container = styled.div`
   display: flex;
   justify-content: center;
   align-items: center;
+  @media only screen and (min-width: 320px) and (max-width: 768px) {
+    width: 100%;
+    height: 100%;
+    background-color: #f7f7f7;
+  }
 
   article {
     width: 80%;
@@ -98,7 +103,13 @@ const Container = styled.div`
     flex-direction: column;
     border-radius: 1rem;
     justify-content: center;
+
     gap: 2rem;
+    @media only screen and (min-width: 320px) and (max-width: 768px) {
+      width: 100%;
+      height: 100%;
+      margin-top: 2rem;
+    }
 
     .footer_top {
       width: 100%;
@@ -106,6 +117,13 @@ const Container = styled.div`
       display: flex;
       justify-content: center;
       align-items: center;
+      @media only screen and (min-width: 320px) and (max-width: 768px) {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+      }
       .top_left {
         width: 40%;
         height: 100%;
@@ -113,6 +131,12 @@ const Container = styled.div`
         flex-direction: column;
         justify-content: center;
         gap: 0.5rem;
+        @media only screen and (min-width: 320px) and (max-width: 768px) {
+          width: 100%;
+          height: 100%;
+          display: flex;
+          align-items: center;
+        }
         .demo_btn {
           padding: 0.5rem 0.9rem;
           border-radius: 2rem;
@@ -151,6 +175,10 @@ const Container = styled.div`
         width: 40%;
         height: 100%;
         background-color: #619b15;
+        @media only screen and (min-width: 320px) and (max-width: 768px) {
+          width: 90%;
+          height: 100%;
+        }
         img {
           width: 100%;
           height: 100%;
@@ -173,12 +201,23 @@ const Container = styled.div`
       height: 32%;
       display: flex;
       justify-content: center;
+      @media only screen and (min-width: 320px) and (max-width: 768px) {
+        width: 100%;
+        height: 100%;
+
+        flex-direction: column;
+        padding-left: 2rem;
+      }
       .down_left {
         width: 40%;
         height: 100%;
         display: flex;
         flex-direction: column;
         gap: 0.5rem;
+        @media only screen and (min-width: 320px) and (max-width: 768px) {
+          width: 100%;
+          height: 100%;
+        }
         img {
           width: 30%;
           height: 25%;
@@ -205,6 +244,12 @@ const Container = styled.div`
         height: 100%;
         display: flex;
         gap: 2rem;
+        @media only screen and (min-width: 320px) and (max-width: 768px) {
+          width: 100%;
+          height: 100%;
+
+          flex-direction: column;
+        }
         ul {
           display: flex;
           flex-direction: column;

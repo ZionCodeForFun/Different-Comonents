@@ -96,6 +96,11 @@ const Container = styled.div`
   background-color: #313131;
   display: flex;
   justify-content: center;
+  @media only screen and (min-width: 320px) and (max-width: 768px) {
+    width: 100%;
+    height: 100%;
+    background-color: white;
+  }
   article {
     width: 90%;
     height: 100%;

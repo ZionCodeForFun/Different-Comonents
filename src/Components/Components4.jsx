@@ -56,6 +56,11 @@ const Container = styled.div`
   display: flex;
   justify-content: center;
   align-items: center;
+  @media only screen and (min-width: 320px) and (max-width: 768px) {
+    width: 100%;
+    height: 100%;
+    background-color: #f7f7f7;
+  }
   article {
     width: 90%;
     height: 90%;
@@ -65,6 +70,9 @@ const Container = styled.div`
     gap: 2rem;
     justify-content: center;
     border-radius: 2rem;
+    @media only screen and (min-width: 320px) and (max-width: 768px) {
+      width: 100%;
+    }
     header {
       width: 100%;
       height: 4rem;
@@ -72,6 +80,13 @@ const Container = styled.div`
       display: flex;
       justify-content: space-around;
       align-items: center;
+      @media only screen and (min-width: 320px) and (max-width: 768px) {
+        width: 100%;
+        height: 100%;
+        ul li {
+          display: none;
+        }
+      }
       img {
       }
       ul {
@@ -105,6 +120,13 @@ const Container = styled.div`
       display: flex;
       justify-content: center;
       border-radius: 2rem;
+      @media only screen and (min-width: 320px) and (max-width: 768px) {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
       .hero_left {
         width: 48%;
         height: 100%;
@@ -113,6 +135,13 @@ const Container = styled.div`
 
         gap: 2rem;
         padding: 2rem;
+        @media only screen and (min-width: 320px) and (max-width: 768px) {
+          width: 100%;
+          height: 100%;
+          text-align: center;
+          display: flex;
+          align-items: center;
+        }
         .smart_btn {
           padding: 0.5rem 0.9rem;
           border-radius: 2rem;
@@ -156,6 +185,12 @@ const Container = styled.div`
         display: flex;
 
         padding: 2rem;
+        @media only screen and (min-width: 320px) and (max-width: 768px) {
+          width: 100%;
+          height: 100%;
+          display: flex;
+          justify-content: center;
+        }
 
         img {
           width: 100%;
